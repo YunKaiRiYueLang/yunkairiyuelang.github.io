@@ -1,63 +1,63 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="KLARF 在缺陷检测数据流中的位置">
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
-      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+      <path d="M0,0 L0,6 L9,3 z" fill="#7b8794"/>
     </marker>
     <style>
-      .title { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .title { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #1f2937; }
       .box-title { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 17px; font-weight: 700; }
-      .box-desc { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 13px; fill: #475569; }
+      .box-desc { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 13px; fill: #52606d; }
       .mono { font-family: Consolas, 'Courier New', monospace; font-size: 13px; font-weight: 700; }
     </style>
   </defs>
 
-  <rect x="0" y="0" width="960" height="300" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="300" rx="20" fill="#f5f7fa" stroke="#d8dee6" stroke-width="1.5"/>
   <text x="480" y="43" text-anchor="middle" class="title">KLARF 在缺陷检测流程中的位置</text>
 
   <!-- 1. Inspection tool -->
-  <rect x="40" y="92" width="190" height="150" rx="16" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
-  <circle cx="135" cy="127" r="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-  <circle cx="129" cy="123" r="2.5" fill="#ef4444"/>
-  <circle cx="140" cy="131" r="2.5" fill="#ef4444"/>
-  <circle cx="137" cy="119" r="2.2" fill="#f59e0b"/>
-  <text x="135" y="174" text-anchor="middle" class="box-title" fill="#1d4ed8">检测设备</text>
+  <rect x="40" y="92" width="190" height="150" rx="16" fill="#ffffff" stroke="#c5cfd9" stroke-width="2"/>
+  <circle cx="135" cy="127" r="17" fill="#e9eff5" stroke="#2f4b6e" stroke-width="2"/>
+  <circle cx="129" cy="123" r="2.5" fill="#8f5b4a"/>
+  <circle cx="140" cy="131" r="2.5" fill="#8f5b4a"/>
+  <circle cx="137" cy="119" r="2.2" fill="#b08a55"/>
+  <text x="135" y="174" text-anchor="middle" class="box-title" fill="#2f4b6e">检测设备</text>
   <text x="135" y="199" text-anchor="middle" class="box-desc">扫描晶圆，记录缺陷</text>
   <text x="135" y="220" text-anchor="middle" class="box-desc">坐标 / 尺寸 / 分类</text>
 
   <!-- arrow 1 -->
-  <line x1="234" y1="167" x2="262" y2="167" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="234" y1="167" x2="262" y2="167" stroke="#7b8794" stroke-width="2.5" marker-end="url(#arrow)"/>
 
   <!-- 2. KLARF text -->
-  <rect x="270" y="92" width="190" height="150" rx="16" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
-  <text x="365" y="130" text-anchor="middle" class="mono" fill="#c2410c">KLARF</text>
-  <text x="317" y="151" class="mono" fill="#9a3412">FileVersion ...;</text>
-  <text x="317" y="169" class="mono" fill="#9a3412">ClassLookup ...;</text>
-  <text x="317" y="187" class="mono" fill="#9a3412">DefectList ...;</text>
-  <text x="365" y="222" text-anchor="middle" class="box-title" fill="#c2410c">KLARF 文本文件</text>
+  <rect x="270" y="92" width="190" height="150" rx="16" fill="#f8f4ee" stroke="#b08968" stroke-width="2"/>
+  <text x="365" y="130" text-anchor="middle" class="mono" fill="#7a5638">KLARF</text>
+  <text x="317" y="151" class="mono" fill="#6f563f">FileVersion ...;</text>
+  <text x="317" y="169" class="mono" fill="#6f563f">ClassLookup ...;</text>
+  <text x="317" y="187" class="mono" fill="#6f563f">DefectList ...;</text>
+  <text x="365" y="222" text-anchor="middle" class="box-title" fill="#7a5638">KLARF 文本文件</text>
 
   <!-- arrow 2 -->
-  <line x1="464" y1="167" x2="492" y2="167" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="464" y1="167" x2="492" y2="167" stroke="#7b8794" stroke-width="2.5" marker-end="url(#arrow)"/>
 
   <!-- 3. systems -->
-  <rect x="500" y="92" width="190" height="150" rx="16" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
-  <rect x="541" y="118" width="12" height="34" rx="2" fill="#34d399"/>
-  <rect x="560" y="130" width="12" height="22" rx="2" fill="#10b981"/>
-  <rect x="579" y="110" width="12" height="42" rx="2" fill="#059669"/>
-  <text x="595" y="174" text-anchor="middle" class="box-title" fill="#047857">MES / YMS / 良率</text>
+  <rect x="500" y="92" width="190" height="150" rx="16" fill="#ffffff" stroke="#c5cfd9" stroke-width="2"/>
+  <rect x="541" y="118" width="12" height="34" rx="2" fill="#7f9db5"/>
+  <rect x="560" y="130" width="12" height="22" rx="2" fill="#c5cfd9"/>
+  <rect x="579" y="110" width="12" height="42" rx="2" fill="#456784"/>
+  <text x="595" y="174" text-anchor="middle" class="box-title" fill="#3f5e78">MES / YMS / 良率</text>
   <text x="595" y="199" text-anchor="middle" class="box-desc">统计缺陷、看趋势</text>
   <text x="595" y="220" text-anchor="middle" class="box-desc">判级、辅助良率分析</text>
 
   <!-- arrow 3 -->
-  <line x1="694" y1="167" x2="722" y2="167" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="694" y1="167" x2="722" y2="167" stroke="#7b8794" stroke-width="2.5" marker-end="url(#arrow)"/>
 
   <!-- 4. outputs -->
-  <rect x="730" y="92" width="190" height="150" rx="16" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
-  <circle cx="825" cy="145" r="37" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
-  <circle cx="812" cy="138" r="3.2" fill="#ef4444"/>
-  <circle cx="834" cy="132" r="3.2" fill="#ef4444"/>
-  <circle cx="842" cy="154" r="3.2" fill="#f59e0b"/>
-  <circle cx="821" cy="160" r="3.2" fill="#10b981"/>
-  <circle cx="810" cy="154" r="3.2" fill="#8b5cf6"/>
-  <text x="825" y="204" text-anchor="middle" class="box-title" fill="#6d28d9">Wafer Map / 报表</text>
-  <text x="825" y="227" text-anchor="middle" class="box-desc">图是给人看的，数据是给系统读的</text>
+  <rect x="730" y="92" width="190" height="150" rx="16" fill="#ffffff" stroke="#c5cfd9" stroke-width="2"/>
+  <circle cx="825" cy="145" r="37" fill="#e9eff5" stroke="#c5cfd9" stroke-width="2"/>
+  <circle cx="812" cy="138" r="3.2" fill="#8f5b4a"/>
+  <circle cx="834" cy="132" r="3.2" fill="#8f5b4a"/>
+  <circle cx="842" cy="154" r="3.2" fill="#b08a55"/>
+  <circle cx="821" cy="160" r="3.2" fill="#c5cfd9"/>
+  <circle cx="810" cy="154" r="3.2" fill="#c5cfd9"/>
+  <text x="825" y="204" text-anchor="middle" class="box-title" fill="#2f4b6e">Wafer Map / 报表</text>
+  <text x="825" y="227" text-anchor="middle" class="box-desc">图给人看，数据给系统读</text>
 </svg>

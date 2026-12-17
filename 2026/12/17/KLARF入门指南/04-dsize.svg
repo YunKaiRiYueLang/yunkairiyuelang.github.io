@@ -1,44 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-label="DSIZE 等效圆直径示意图">
   <defs>
     <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
-      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+      <path d="M0,0 L0,6 L9,3 z" fill="#7b8794"/>
     </marker>
     <style>
-      .title { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .title { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #1f2937; }
       .label { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 15px; fill: #334155; }
-      .small { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 13px; fill: #475569; }
-      .formula { font-family: Consolas, 'Courier New', monospace; font-size: 16px; font-weight: 700; fill: #1d4ed8; }
-      .big { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #c2410c; }
+      .small { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 13px; fill: #52606d; }
+      .formula { font-family: Consolas, 'Courier New', monospace; font-size: 16px; font-weight: 700; fill: #2f5b7f; }
+      .big { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #8a5a33; }
     </style>
   </defs>
 
-  <rect x="0" y="0" width="960" height="340" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="340" rx="20" fill="#f5f7fa" stroke="#d8dee6" stroke-width="1.5"/>
   <text x="480" y="42" text-anchor="middle" class="title">DSIZE：把缺陷面积折算成“等面积圆”的直径</text>
 
   <!-- left square -->
-  <rect x="180" y="112" width="150" height="150" fill="#dbeafe" stroke="#3b82f6" stroke-width="2.5"/>
-  <line x1="180" y1="96" x2="330" y2="96" stroke="#3b82f6" stroke-width="1.5"/>
-  <line x1="180" y1="91" x2="180" y2="101" stroke="#3b82f6" stroke-width="1.5"/>
-  <line x1="330" y1="91" x2="330" y2="101" stroke="#3b82f6" stroke-width="1.5"/>
-  <text x="255" y="88" text-anchor="middle" class="small" fill="#1d4ed8">50 µm</text>
-  <text x="255" y="175" text-anchor="middle" class="label bold" fill="#1e3a8a">面积 = 50 × 50</text>
-  <text x="255" y="202" text-anchor="middle" class="label bold" fill="#1e3a8a">= 2500 µm²</text>
+  <rect x="180" y="112" width="150" height="150" fill="#e8eef4" stroke="#2f5b7f" stroke-width="2.5"/>
+  <line x1="180" y1="96" x2="330" y2="96" stroke="#2f5b7f" stroke-width="1.5"/>
+  <line x1="180" y1="91" x2="180" y2="101" stroke="#2f5b7f" stroke-width="1.5"/>
+  <line x1="330" y1="91" x2="330" y2="101" stroke="#2f5b7f" stroke-width="1.5"/>
+  <text x="255" y="88" text-anchor="middle" class="small" fill="#2f5b7f">50 µm</text>
+  <text x="255" y="175" text-anchor="middle" class="label bold" fill="#2f4b6e">面积 = 50 × 50</text>
+  <text x="255" y="202" text-anchor="middle" class="label bold" fill="#2f4b6e">= 2500 µm²</text>
   <text x="255" y="292" text-anchor="middle" class="small">一个 50 µm × 50 µm 的缺陷区域</text>
 
   <!-- arrow + formula -->
-  <line x1="355" y1="187" x2="425" y2="187" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow2)"/>
-  <rect x="440" y="127" width="170" height="120" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
-  <text x="525" y="158" text-anchor="middle" class="small" fill="#64748b">等面积换算</text>
+  <line x1="355" y1="187" x2="425" y2="187" stroke="#7b8794" stroke-width="2.5" marker-end="url(#arrow2)"/>
+  <rect x="440" y="127" width="170" height="120" rx="14" fill="#ffffff" stroke="#d5dde5"/>
+  <text x="525" y="158" text-anchor="middle" class="small" fill="#7b8794">等面积换算</text>
   <text x="525" y="192" text-anchor="middle" class="formula">D = 2√(A/π)</text>
   <text x="525" y="219" text-anchor="middle" class="small">A = 缺陷面积</text>
 
-  <line x1="624" y1="187" x2="694" y2="187" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow2)"/>
+  <line x1="624" y1="187" x2="694" y2="187" stroke="#7b8794" stroke-width="2.5" marker-end="url(#arrow2)"/>
 
   <!-- right circle -->
-  <circle cx="800" cy="187" r="84.6" fill="#ffedd5" stroke="#f97316" stroke-width="2.5"/>
-  <line x1="715.4" y1="187" x2="884.6" y2="187" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="5 4"/>
-  <circle cx="715.4" cy="187" r="3.5" fill="#c2410c"/>
-  <circle cx="884.6" cy="187" r="3.5" fill="#c2410c"/>
+  <circle cx="800" cy="187" r="84.6" fill="#f6ede4" stroke="#a97142" stroke-width="2.5"/>
+  <line x1="715.4" y1="187" x2="884.6" y2="187" stroke="#8a5a33" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <circle cx="715.4" cy="187" r="3.5" fill="#8a5a33"/>
+  <circle cx="884.6" cy="187" r="3.5" fill="#8a5a33"/>
   <text x="800" y="178" text-anchor="middle" class="big">DSIZE</text>
   <text x="800" y="205" text-anchor="middle" class="big">≈ 56.42 µm</text>
   <text x="800" y="294" text-anchor="middle" class="small">与左图面积相同的圆，其直径就是 DSIZE</text>
