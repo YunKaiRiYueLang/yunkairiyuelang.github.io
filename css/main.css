@@ -2620,7 +2620,7 @@ ul.breadcrumb li:last-child {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #fe1cb0;
+  background: #ffe817;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
